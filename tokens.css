@@ -1,0 +1,327 @@
+/* KTGK — generated from tokens.json */
+
+:root,
+[data-theme="dark"] {
+  --ground: #000000;
+  --ground-raised: #121212;
+  --surface-sidebar: rgba(255, 255, 255, 0.1);
+  --surface-list: rgba(255, 255, 255, 0.05);
+  --sheet: #141414;
+  --bar-top: rgba(30, 30, 30, 0.85);
+  --bar-list: rgba(26, 26, 26, 0.85);
+  --bar-detail: rgba(14, 14, 14, 0.85);
+  --scrim: rgba(0, 0, 0, 0.55);
+  --text: #ffffff;
+  --text-2: rgba(255, 255, 255, 0.8);
+  --text-3: rgba(255, 255, 255, 0.6);
+  --hairline: rgba(255, 255, 255, 0.16);
+  --fg: #ffffff;
+  --fg-inv: #000000;
+  --tint: var(--fg);
+  --on-tint: var(--fg-inv);
+  --tint-wash: rgba(0, 0, 0, 0);
+  --accent: var(--tint);
+  --accent-text: var(--on-tint);
+  --field: rgba(255, 255, 255, 0.06);
+  --field-hover: rgba(255, 255, 255, 0.1);
+  --field-edge: rgba(255, 255, 255, 0.18);
+  --row-hover: rgba(255, 255, 255, 0.1);
+  --row-selected: rgba(255, 255, 255, 0.14);
+  --ticket-hover: rgba(255, 255, 255, 0.06);
+  --ticket-selected: rgba(255, 255, 255, 0.13);
+  --quiet-fill: rgba(255, 255, 255, 0.16);
+  --quiet-edge: rgba(255, 255, 255, 0.35);
+  --quiet-hover: rgba(255, 255, 255, 0.24);
+  --danger: #ffb4ab;
+  --danger-fill: rgba(255, 69, 58, 0.18);
+  --danger-fill-hover: rgba(255, 69, 58, 0.3);
+  --danger-edge: rgba(255, 105, 97, 0.5);
+  --danger-text: #ffffff;
+  --spam: rgba(255, 105, 97, 0.9);
+  --warn-fill: rgba(255, 204, 0, 0.1);
+  --warn-edge: rgba(255, 204, 0, 0.32);
+  --warn-text: #ffe9a3;
+  --brand-pink: #f59dc1;
+  --shadow-sheet: 0 24px 64px rgba(0, 0, 0, 0.5);
+  --shadow-icon: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+[data-theme="light"] {
+  --ground: #f6f6f6;
+  --ground-raised: #fbfbfb;
+  --surface-sidebar: rgba(0, 0, 0, 0.1);
+  --surface-list: rgba(0, 0, 0, 0.05);
+  --sheet: #fbfbfb;
+  --bar-top: rgba(236, 236, 236, 0.85);
+  --bar-list: rgba(238, 238, 238, 0.85);
+  --bar-detail: rgba(248, 248, 248, 0.85);
+  --scrim: rgba(0, 0, 0, 0.22);
+  --text: #000000;
+  --text-2: rgba(0, 0, 0, 0.68);
+  --text-3: rgba(0, 0, 0, 0.48);
+  --hairline: rgba(0, 0, 0, 0.12);
+  --fg: #000000;
+  --fg-inv: #ffffff;
+  --tint: var(--fg);
+  --on-tint: var(--fg-inv);
+  --tint-wash: rgba(0, 0, 0, 0);
+  --accent: var(--tint);
+  --accent-text: var(--on-tint);
+  --field: rgba(0, 0, 0, 0.06);
+  --field-hover: rgba(0, 0, 0, 0.1);
+  --field-edge: rgba(0, 0, 0, 0.18);
+  --row-hover: rgba(0, 0, 0, 0.1);
+  --row-selected: rgba(0, 0, 0, 0.14);
+  --ticket-hover: rgba(0, 0, 0, 0.06);
+  --ticket-selected: rgba(0, 0, 0, 0.13);
+  --quiet-fill: rgba(0, 0, 0, 0.16);
+  --quiet-edge: rgba(0, 0, 0, 0.35);
+  --quiet-hover: rgba(0, 0, 0, 0.24);
+  --danger: #c4271b;
+  --danger-fill: rgba(255, 69, 58, 0.18);
+  --danger-fill-hover: rgba(255, 69, 58, 0.3);
+  --danger-edge: rgba(255, 105, 97, 0.5);
+  --danger-text: #b3261e;
+  --spam: rgba(255, 105, 97, 0.9);
+  --warn-fill: rgba(255, 204, 0, 0.16);
+  --warn-edge: rgba(200, 150, 0, 0.45);
+  --warn-text: #6b4e00;
+  --brand-pink: #f59dc1;
+  --shadow-sheet: 0 24px 64px rgba(0, 0, 0, 0.14);
+  --shadow-icon: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+[data-theme="dark-tint"] {
+  --ground: #000000;
+  --ground-raised: #121212;
+  --surface-sidebar: rgba(255, 255, 255, 0.1);
+  --surface-list: rgba(255, 255, 255, 0.05);
+  --sheet: #141414;
+  --bar-top: rgba(30, 30, 30, 0.85);
+  --bar-list: rgba(26, 26, 26, 0.85);
+  --bar-detail: rgba(14, 14, 14, 0.85);
+  --scrim: rgba(0, 0, 0, 0.55);
+  --text: #ffffff;
+  --text-2: rgba(255, 255, 255, 0.8);
+  --text-3: rgba(255, 255, 255, 0.6);
+  --hairline: rgba(255, 255, 255, 0.16);
+  --fg: #ffffff;
+  --fg-inv: #000000;
+  --tint: #0064e0;
+  --on-tint: #ffffff;
+  --tint-wash: rgba(0, 100, 224, 0.08);
+  --accent: var(--tint);
+  --accent-text: var(--on-tint);
+  --field: rgba(255, 255, 255, 0.06);
+  --field-hover: rgba(255, 255, 255, 0.1);
+  --field-edge: rgba(255, 255, 255, 0.18);
+  --row-hover: rgba(255, 255, 255, 0.1);
+  --row-selected: rgba(255, 255, 255, 0.14);
+  --ticket-hover: rgba(255, 255, 255, 0.06);
+  --ticket-selected: rgba(255, 255, 255, 0.13);
+  --quiet-fill: rgba(255, 255, 255, 0.16);
+  --quiet-edge: rgba(255, 255, 255, 0.35);
+  --quiet-hover: rgba(255, 255, 255, 0.24);
+  --danger: #ffb4ab;
+  --danger-fill: rgba(255, 69, 58, 0.18);
+  --danger-fill-hover: rgba(255, 69, 58, 0.3);
+  --danger-edge: rgba(255, 105, 97, 0.5);
+  --danger-text: #ffffff;
+  --spam: rgba(255, 105, 97, 0.9);
+  --warn-fill: rgba(255, 204, 0, 0.1);
+  --warn-edge: rgba(255, 204, 0, 0.32);
+  --warn-text: #ffe9a3;
+  --brand-pink: #f59dc1;
+  --shadow-sheet: 0 24px 64px rgba(0, 0, 0, 0.5);
+  --shadow-icon: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+[data-theme="light-tint"] {
+  --ground: #f6f6f6;
+  --ground-raised: #fbfbfb;
+  --surface-sidebar: rgba(0, 0, 0, 0.1);
+  --surface-list: rgba(0, 0, 0, 0.05);
+  --sheet: #fbfbfb;
+  --bar-top: rgba(236, 236, 236, 0.85);
+  --bar-list: rgba(238, 238, 238, 0.85);
+  --bar-detail: rgba(248, 248, 248, 0.85);
+  --scrim: rgba(0, 0, 0, 0.22);
+  --text: #000000;
+  --text-2: rgba(0, 0, 0, 0.68);
+  --text-3: rgba(0, 0, 0, 0.48);
+  --hairline: rgba(0, 0, 0, 0.12);
+  --fg: #000000;
+  --fg-inv: #ffffff;
+  --tint: #0064e0;
+  --on-tint: #ffffff;
+  --tint-wash: rgba(0, 100, 224, 0.05);
+  --accent: var(--tint);
+  --accent-text: var(--on-tint);
+  --field: rgba(0, 0, 0, 0.06);
+  --field-hover: rgba(0, 0, 0, 0.1);
+  --field-edge: rgba(0, 0, 0, 0.18);
+  --row-hover: rgba(0, 0, 0, 0.1);
+  --row-selected: rgba(0, 0, 0, 0.14);
+  --ticket-hover: rgba(0, 0, 0, 0.06);
+  --ticket-selected: rgba(0, 0, 0, 0.13);
+  --quiet-fill: rgba(0, 0, 0, 0.16);
+  --quiet-edge: rgba(0, 0, 0, 0.35);
+  --quiet-hover: rgba(0, 0, 0, 0.24);
+  --danger: #c4271b;
+  --danger-fill: rgba(255, 69, 58, 0.18);
+  --danger-fill-hover: rgba(255, 69, 58, 0.3);
+  --danger-edge: rgba(255, 105, 97, 0.5);
+  --danger-text: #b3261e;
+  --spam: rgba(255, 105, 97, 0.9);
+  --warn-fill: rgba(255, 204, 0, 0.16);
+  --warn-edge: rgba(200, 150, 0, 0.45);
+  --warn-text: #6b4e00;
+  --brand-pink: #f59dc1;
+  --shadow-sheet: 0 24px 64px rgba(0, 0, 0, 0.14);
+  --shadow-icon: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) {
+    --ground: #f6f6f6;
+    --ground-raised: #fbfbfb;
+    --surface-sidebar: rgba(0, 0, 0, 0.1);
+    --surface-list: rgba(0, 0, 0, 0.05);
+    --sheet: #fbfbfb;
+    --bar-top: rgba(236, 236, 236, 0.85);
+    --bar-list: rgba(238, 238, 238, 0.85);
+    --bar-detail: rgba(248, 248, 248, 0.85);
+    --scrim: rgba(0, 0, 0, 0.22);
+    --text: #000000;
+    --text-2: rgba(0, 0, 0, 0.68);
+    --text-3: rgba(0, 0, 0, 0.48);
+    --hairline: rgba(0, 0, 0, 0.12);
+    --fg: #000000;
+    --fg-inv: #ffffff;
+    --tint: var(--fg);
+    --on-tint: var(--fg-inv);
+    --tint-wash: rgba(0, 0, 0, 0);
+    --accent: var(--tint);
+    --accent-text: var(--on-tint);
+    --field: rgba(0, 0, 0, 0.06);
+    --field-hover: rgba(0, 0, 0, 0.1);
+    --field-edge: rgba(0, 0, 0, 0.18);
+    --row-hover: rgba(0, 0, 0, 0.1);
+    --row-selected: rgba(0, 0, 0, 0.14);
+    --ticket-hover: rgba(0, 0, 0, 0.06);
+    --ticket-selected: rgba(0, 0, 0, 0.13);
+    --quiet-fill: rgba(0, 0, 0, 0.16);
+    --quiet-edge: rgba(0, 0, 0, 0.35);
+    --quiet-hover: rgba(0, 0, 0, 0.24);
+    --danger: #c4271b;
+    --danger-fill: rgba(255, 69, 58, 0.18);
+    --danger-fill-hover: rgba(255, 69, 58, 0.3);
+    --danger-edge: rgba(255, 105, 97, 0.5);
+    --danger-text: #b3261e;
+    --spam: rgba(255, 105, 97, 0.9);
+    --warn-fill: rgba(255, 204, 0, 0.16);
+    --warn-edge: rgba(200, 150, 0, 0.45);
+    --warn-text: #6b4e00;
+    --brand-pink: #f59dc1;
+    --shadow-sheet: 0 24px 64px rgba(0, 0, 0, 0.14);
+    --shadow-icon: 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
+}
+
+:root {
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-14: 14px;
+  --space-16: 16px;
+  --space-32: 32px;
+  --radius-4: 4px;
+  --radius-5: 5px;
+  --radius-6: 6px;
+  --radius-7: 7px;
+  --radius-8: 8px;
+  --radius-9: 9px;
+  --radius-10: 10px;
+  --radius-round: 50%;
+  --control-height: 28px;
+  --button-height: 30px;
+  --tile-height: 60px;
+  --thumb-size: 64px;
+  --icon-app: 48px;
+  --icon-row: 20px;
+  --sheet-width: 560px;
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.title {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+.section {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.3;
+  font-weight: 600;
+}
+
+.body {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 400;
+}
+
+.body-strong {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+.control {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+.label {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.caption {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 400;
+}
+
+.tile-label {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 1.3;
+  font-weight: 500;
+}
+
+.count {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 700;
+}
+
+.input-mobile {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.45;
+  font-weight: 400;
+}
