@@ -6,6 +6,7 @@ KTGK is a monochrome, app-sized interface language for small web tools that sit 
 
 - **Monochrome by default, tintable by one knob.** Out of the box the UI is black and white with alpha tints and no colour cast: `tint` aliases `fg`, so `accent` is white in dark mode and black in light. To give a product its own colour, change three tokens and nothing else (see Tinting). The only other hues are the app icons, `warn-*` notices and the `danger`/`spam` reds.
 - **UI-sized, not web-sized.** Use 13px body text, 28px controls and radii from `radius-4` to `radius-10`. If something looks like a marketing page, shrink it.
+- **A step bigger under a finger.** On touch screens the type and hit targets grow one step (15px body, 36px controls) so the UI stays app-sized but easy to tap. Spacing, radii and icons don't change.
 - **Flush, not carded.** Columns and sections sit edge to edge, divided by `hairline`. Hierarchy comes from three background tints (`surface-sidebar` > `surface-list` > `ground`), not from boxes. The `Sheet` is the one rounded container.
 - **Even insets.** Every title bar pads `space-10` on all four sides, so back buttons and Home always land at (10, 10).
 - **Concentric corners.** An inner radius equals the outer radius minus the inset (`radius-7` track, `space-2` inset, `radius-5` segment).
@@ -48,7 +49,8 @@ KTGK is a monochrome, app-sized interface language for small web tools that sit 
 - **Body:** `body` (13px, 400) is the default. Use `body-strong` for row subjects and `control` (500) for pills and rows.
 - **Small text:** `label` (12px, 600, +0.2px) goes above fields, `caption` (12px) for hints and details, and `tile-label` under icons.
 - **Counts:** `count` (11px, 700, tabular) is for badges.
-- **Mobile inputs:** text inputs switch to `input-mobile` (16px) at 640px and below.
+- **Mobile inputs:** text inputs switch to `input-mobile` (16px) at 640px and below, and on touch screens.
+- **Touch:** each style has a touch size (`title` 17px, `body`/`section`/`control` 15px, `label`/`caption`/`tile-label` 13px, `count` 12px). See Density.
 
 ## Space and size
 
@@ -56,6 +58,14 @@ KTGK is a monochrome, app-sized interface language for small web tools that sit 
 - **Sizes:** `control-height` is 28px, `button-height` 30px, `tile-height` 60px and `thumb-size` 64px. App icons are `icon-app` (48px) in the springboard, 28px in title bars, 24px in ticket rows and `icon-row` (20px) in the sidebar.
 - **Radii:** use `radius-4` for the checkbox and toggle, `radius-6` for inputs, pills and rows, and `radius-7` for buttons and notices. `radius-8` is for tiles, `radius-9` for thumbnails and `radius-10` for the sheet only.
 - **Shadows:** `shadow-sheet` is the only cast shadow. `shadow-icon` is a drop-shadow on app icons.
+
+## Density
+
+- Two densities: **Compact** (the default, for mouse and trackpad) and **Touch**. Touch applies automatically under `@media (pointer: coarse)`, so phones and iPads get it at any width; a narrow desktop window stays compact.
+- Touch raises the type one step and the hit targets to 36–40px: `control-height` 36, `button-height` 40, `tile-height` 68, `thumb-size` 72, `icon-row` 24, the checkbox 20, the toggle 36×20, filter segments 32 and the screenshot remove button 22. Inputs get 16px text and 9px 12px padding.
+- Spacing tokens, radii, hairlines and `icon-app` stay the same in both, so layouts and concentric corners hold.
+- Set `data-density="touch"` on any element to force Touch inside it (useful for previews), or `data-density="compact"` on the root to opt a touch device out.
+- Components read sizes only through tokens (`--text-title`, `--text-body`, `--text-small`, `--text-count`, `--control-height` …). Never hard-code a font size or control height, or it won't scale.
 
 ## Layout
 
@@ -72,8 +82,8 @@ KTGK is a monochrome, app-sized interface language for small web tools that sit 
 
 ## Using this repository
 
-- **`tokens.json`:** the source of truth for colour (Dark, Light and their tinted twins), type, spacing, radius, shadow and size.
-- **`tokens.css`:** compiled from `tokens.json` as CSS custom properties. Themes are selected with `data-theme`. With no `data-theme`, the root follows `prefers-color-scheme`.
+- **`tokens.json`:** the source of truth for colour (Dark, Light and their tinted twins), type, spacing, radius, shadow, size and density. Type styles carry a `touchFontSize` and size tokens a `touch` value.
+- **`tokens.css`:** compiled from `tokens.json` as CSS custom properties. Themes are selected with `data-theme`. With no `data-theme`, the root follows `prefers-color-scheme`. Density follows `pointer: coarse`, or `data-density`.
 - **`components/bundle.css`:** the component styles, built only on those variables. Load it after `tokens.css`.
 - **`components/<Name>/`:** each component has a `README.md` with usage rules and a `preview.html` that opens directly in a browser.
 - **`assets/`:** the logo, the platform glyphs, the back chevron, the squircle icon mask and sample app icons.

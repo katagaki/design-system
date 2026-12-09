@@ -252,47 +252,119 @@
   --icon-app: 48px;
   --icon-row: 20px;
   --sheet-width: 560px;
+  --check-size: 16px;
+  --toggle-width: 28px;
+  --toggle-height: 16px;
+  --segment-height: 24px;
+  --remove-size: 14px;
+  --glyph-chevron: 14px;
+  --glyph-platform: 22px;
+  --row-pad: 8px;
+  --input-pad-y: 6px;
+  --input-pad-x: 9px;
+  --text-title: 15px;
+  --text-body: 13px;
+  --text-small: 12px;
+  --text-count: 11px;
+  --line-count: 16px;
+  --text-input: var(--text-body);
   --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@media (pointer: coarse) {
+  :root:not([data-density="compact"]) {
+    --control-height: 36px;
+    --button-height: 40px;
+    --tile-height: 68px;
+    --thumb-size: 72px;
+    --icon-row: 24px;
+    --check-size: 20px;
+    --toggle-width: 36px;
+    --toggle-height: 20px;
+    --segment-height: 32px;
+    --remove-size: 22px;
+    --glyph-chevron: 16px;
+    --glyph-platform: 24px;
+    --row-pad: 10px;
+    --input-pad-y: 9px;
+    --input-pad-x: 12px;
+    --text-title: 17px;
+    --text-body: 15px;
+    --text-small: 13px;
+    --text-count: 12px;
+    --line-count: 18px;
+    --text-input: 16px;
+  }
+}
+
+[data-density="touch"] {
+  --control-height: 36px;
+  --button-height: 40px;
+  --tile-height: 68px;
+  --thumb-size: 72px;
+  --icon-row: 24px;
+  --check-size: 20px;
+  --toggle-width: 36px;
+  --toggle-height: 20px;
+  --segment-height: 32px;
+  --remove-size: 22px;
+  --glyph-chevron: 16px;
+  --glyph-platform: 24px;
+  --row-pad: 10px;
+  --input-pad-y: 9px;
+  --input-pad-x: 12px;
+  --text-title: 17px;
+  --text-body: 15px;
+  --text-small: 13px;
+  --text-count: 12px;
+  --line-count: 18px;
+  --text-input: 16px;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --text-input: 16px;
+  }
 }
 
 .title {
   font-family: var(--font-sans);
-  font-size: 15px;
+  font-size: var(--text-title);
   line-height: 1.2;
   font-weight: 600;
 }
 
 .section {
   font-family: var(--font-sans);
-  font-size: 13px;
+  font-size: var(--text-body);
   line-height: 1.3;
   font-weight: 600;
 }
 
 .body {
   font-family: var(--font-sans);
-  font-size: 13px;
+  font-size: var(--text-body);
   line-height: 1.4;
   font-weight: 400;
 }
 
 .body-strong {
   font-family: var(--font-sans);
-  font-size: 13px;
+  font-size: var(--text-body);
   line-height: 1.4;
   font-weight: 600;
 }
 
 .control {
   font-family: var(--font-sans);
-  font-size: 13px;
+  font-size: var(--text-body);
   line-height: 1.4;
   font-weight: 500;
 }
 
 .label {
   font-family: var(--font-sans);
-  font-size: 12px;
+  font-size: var(--text-small);
   line-height: 1.4;
   font-weight: 600;
   letter-spacing: 0.2px;
@@ -300,22 +372,22 @@
 
 .caption {
   font-family: var(--font-sans);
-  font-size: 12px;
+  font-size: var(--text-small);
   line-height: 1.4;
   font-weight: 400;
 }
 
 .tile-label {
   font-family: var(--font-sans);
-  font-size: 12px;
+  font-size: var(--text-small);
   line-height: 1.3;
   font-weight: 500;
 }
 
 .count {
   font-family: var(--font-sans);
-  font-size: 11px;
-  line-height: 16px;
+  font-size: var(--text-count);
+  line-height: var(--line-count);
   font-weight: 700;
 }
 
